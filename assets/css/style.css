@@ -1,0 +1,192 @@
+@font-face {
+  font-family: "Cedarville Cursive";
+  src: url("../fonts/Cedarville-Cursive.ttf") format("truetype");
+  font-display: swap;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* Title: cursor + name */
+.title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: clamp(2rem, 8vw, 3rem);
+}
+
+.title h1 {
+  margin: 0;
+  font-family: "Cedarville Cursive", cursive;
+  font-weight: normal;
+}
+
+.title h1 a {
+  color: black;
+  text-decoration: none;
+}
+
+.title h1.typing {
+  overflow: hidden;
+  white-space: nowrap;
+  width: 6ch;
+  padding-right: 0.2em;
+  animation: typing 1.5s steps(6) 1;
+}
+
+.cursor {
+  width: 0.35em;
+  height: 1em;
+  background: #00ff9c;
+  animation: blink 1s steps(1) infinite;
+}
+
+/* Navigation */
+.links {
+  display: flex;
+  gap: 24px;
+  margin: 32px 0;
+}
+
+.links a {
+  color: black;
+  text-decoration: none;
+}
+
+.links a:hover,
+.links a:focus {
+  color: #00a86b;
+}
+
+/* Project cards */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  border: 1px solid black;
+  padding: 16px;
+}
+
+.stack {
+  color: #00a86b;
+}
+
+/* Footer */
+.contact {
+  display: flex;
+  gap: 24px;
+  margin-top: 64px;
+}
+
+.contact a {
+  color: black;
+}
+
+.contact a:hover,
+.contact a:focus {
+  color: #00a86b;
+}
+
+/* Animations */
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+@keyframes typing {
+  from { width: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor,
+  .title h1.typing {
+    animation: none;
+  }
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.card-links {
+  display: flex;
+  gap: 16px;
+}
+
+.card-links a {
+  color: black;
+}
+
+.card-links a:hover,
+.card-links a:focus {
+  color: #00a86b;
+}
+
+/* Terminal block (home page) */
+.terminal {
+  font-family: "Courier New", monospace;
+  line-height: 1.8;
+}
+
+.terminal p {
+  margin: 0;
+}
+
+.terminal .answer {
+  margin-bottom: 16px;
+}
+
+.prompt {
+  color: #00a86b;
+}
+
+/* About me */
+.about {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.about-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.about-item p {
+  margin: 0;
+}
+
+.icon {
+  width: 1.5rem;
+  height: 1.5rem;
+  flex-shrink: 0;
+  fill: none;
+  stroke: #00a86b;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.hello {
+  margin-top: 32px;
+  padding-left: 16px;
+  border-left: 4px solid #00ff9c;
+}
+
+.hello p {
+  margin: 0;
+  font-family: "Cedarville Cursive", cursive;
+  font-size: 1.5rem;
+  line-height: 1.6;
+}
