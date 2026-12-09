@@ -149,6 +149,16 @@ body {
   color: #00a86b;
 }
 
+.terminal a {
+  margin-right: 16px;
+  color: #00a86b;
+}
+
+.terminal a:hover,
+.terminal a:focus {
+  color: black;
+}
+
 /* About me */
 .about {
   display: flex;
